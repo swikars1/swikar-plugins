@@ -1,0 +1,8 @@
+{
+  "name": "ai-shorts-factory",
+  "version": "0.1.0",
+  "description": "Turn a rough idea into a finished 9:16 AI short — brief, script, shot list, images, clips, audio, edit and upload metadata. Stops short of publishing.",
+  "author": { "name": "swikar" },
+  "keywords": ["youtube", "shorts", "video", "ai-video", "higgsfield", "ffmpeg", "content"],
+  "license": "MIT"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "swikar-plugins",
+  "description": "Plugins by swikar. AI video production and content tooling for Claude.",
+  "owner": {
+    "name": "swikar",
+    "email": "swikarsharma@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "ai-shorts-factory",
+      "displayName": "AI Shorts Factory",
+      "source": "./plugins/ai-shorts-factory",
+      "description": "Turn a rough idea into a finished 9:16 AI short — brief, script, shot list, images, clips, audio, edit and upload metadata. Stops short of publishing.",
+      "version": "0.1.0",
+      "author": { "name": "swikar" },
+      "license": "MIT",
+      "category": "content-creation",
+      "keywords": ["youtube", "shorts", "video", "ai-video", "higgsfield", "ffmpeg", "content"],
+      "tags": ["video", "youtube-shorts", "ai-generation", "ffmpeg", "pipeline"]
+    }
+  ]
+}
